@@ -1,0 +1,110 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+
+# Node
+node_modules/
+.next/
+out/
+build/
+dist/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.fleet/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.pid
+*.seed
+*.pid.lock
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Storage
+data/
+storage/
+uploads/
+.cache/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+.temp/
+
+# Testing
+coverage/
+.nyc_output/
+*.cover
+
+# Logs
+logs/
+*.log.*
+
+# ML/AI Models & Artifacts
+*.h5
+*.hdf5
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.pb
+*.safetensors
+models/*.pth
+models/*.h5
+checkpoints/
+wandb/
+mlruns/
+.neptune/
+runs/
+experiments/
+
+# Hugging Face Cache
+.cache/huggingface/
+
